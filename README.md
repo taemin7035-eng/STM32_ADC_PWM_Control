@@ -65,4 +65,4 @@ UART를 통해 ADC 값과 PWM 제어 상태를 확인할 수 있다.
 
 ## 4. 시연 영상
 
-YouTube 링크: 영상 업로드 후 추가
+[프로젝트 시연 영상 (YouTube)] https://youtu.be/QE8w0G5yIsI
